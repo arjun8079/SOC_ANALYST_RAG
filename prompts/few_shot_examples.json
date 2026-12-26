@@ -1,0 +1,14 @@
+[
+  {
+    "log": "2026-11-08 03:18:22 | user=vikram.joshi | event=LOGIN_FAILED | src_ip=198.51.100.77 | host=rdp-bastion (18 attempts) -> LOGIN_SUCCESS",
+    "response": "Severity: High\nAnalysis: Account vikram.joshi experienced a burst of failed logins at 03:18 from external IP 198.51.100.77 followed immediately by a successful sign-in on rdp-bastion. That pattern strongly points to credential stuffing or a successful brute-force intrusion.\nRecommended Response: Lock down the account right away, revoke active sessions, block 198.51.100.77 at the firewall/bastion, force a credential reset with MFA check, and audit everything executed after 03:18.\nDo: Disable vikram.joshi, block the attacking IP, rotate credentials, and inspect post-login activity logs on rdp-bastion.\nDon't: Do not stop at a simple password change without checking whether the attacker already accessed internal resources."
+  },
+  {
+    "log": "2026-11-11 16:45:10 | host=WKSTN-LEGAL-02 | user=meera.kapoor | event=OUTBOUND_TRANSFER | dest_ip=192.0.2.88 | dest_country=Unknown | size=3.1GB | protocol=HTTPS",
+    "response": "Severity: Critical\nAnalysis: Legal workstation WKSTN-LEGAL-02 uploaded 3.1 GB over HTTPS under user meera.kapoor to an unrecognized external IP (192.0.2.88) with no known country mapping. This volume is consistent with potential high-impact data exfiltration.\nRecommended Response: Immediately disconnect WKSTN-LEGAL-02 from the corporate network while leaving it powered on, preserve network flow and proxy logs for 192.0.2.88, and investigate which sensitive files were touched prior to 16:45.\nDo: Quarantine the endpoint from the network, collect firewall/traffic telemetry, capture volatile forensic artifacts, and review file access history.\nDon't: Do not tip off meera.kapoor beforehand and do not power off the machine, since doing so destroys live memory evidence."
+  },
+  {
+    "log": "2026-11-15 10:22:04 | user=arjun.mehta | event=LOGIN_SUCCESS | src_ip=203.0.113.40 | host=corp-wifi | time=working hours",
+    "response": "Severity: Low\nAnalysis: A single successful login for arjun.mehta occurred during regular business hours (10:22) from the trusted corp-wifi network (203.0.113.40) with no anomalous indicators.\nRecommended Response: No containment or escalation is required; retain the event in standard authentication logs for baseline tracking.\nDo: Log this as routine authenticated activity and close the alert without escalation.\nDon't: Do not escalate normal working-hours logins, as unnecessary tickets create alert fatigue for the SOC team."
+  }
+]

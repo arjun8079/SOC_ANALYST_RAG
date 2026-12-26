@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soc-rag-analyst"
+version = "0.1.0"
+description = "Playbook-grounded security log triage with local semantic retrieval."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "faiss-cpu==1.16.1",
+    "numpy==2.5.1",
+    "pandas==3.0.5",
+    "pypdf==7.4.2",
+    "python-dotenv==1.2.4",
+    "requests==2.34.2",
+    "sentence-transformers==6.3.0",
+    "streamlit==1.60.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.black]
+line-length = 88
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra"

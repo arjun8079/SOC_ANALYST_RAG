@@ -1,0 +1,7 @@
+# Sample logs covering all 5 playbook alerts + 1 unknown log (no-match fallback test)
+2026-12-20 02:12:48 | user=rahul.sharma | event=LOGIN_FAILED | src_ip=185.220.101.45 | host=vpn-gateway | event=LOGIN_SUCCESS
+2026-12-21 14:30:05 | host=LAPTOP-HR-07 | user=priya.nair | event=OUTBOUND_TRANSFER | dest_ip=91.214.124.10 | dest_country=Unknown | size=2.4GB | protocol=HTTPS
+2026-12-22 11:15:42 | host=LAPTOP-FIN-03 | user=amit.verma | event=PROCESS_CREATED | process=powershell.exe | args=-enc JABjAGwAaQBlAG4AdAAgAD0AIABOAGUAdwAtAE8AYgBqAGUAYwB0AA== | parent=winword.exe
+2026-12-23 09:41:22 | user=neha.gupta | event=EMAIL_RECEIVED | from=hr-support@c0mpany-payroll.com | subject=Urgent: Verify your salary account | link=http://c0mpany-payroll.com/login | attachment=none
+2026-12-24 10:05:30 | user=suresh.kumar | event=LOGIN_SUCCESS | src_ip=203.0.113.25 | host=office-wifi | time=working hours
+2026-12-25 18:00:00 | user=guest.sensor | event=PRINTER_JAM | host=FLOOR2-PRINTER | status=paper_empty

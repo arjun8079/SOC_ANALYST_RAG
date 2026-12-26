@@ -1,0 +1,4 @@
+# Synthetic examples for documentation and manual testing; no real telemetry or credentials.
+2026-12-26 09:12:00 | user=demo.user | event=LOGIN_FAILED | src_ip=192.0.2.45 | host=demo-vpn
+2026-12-26 09:13:00 | user=demo.user | event=LOGIN_SUCCESS | src_ip=192.0.2.45 | host=demo-vpn
+2026-12-26 11:30:00 | user=demo.hr | event=EMAIL_RECEIVED | from=it-support@example.invalid | subject=Review your account | link=https://example.invalid/login

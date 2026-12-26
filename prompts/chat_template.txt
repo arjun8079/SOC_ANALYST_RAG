@@ -1,0 +1,17 @@
+{system_prompt}
+
+### Few-Shot Examples
+{few_shot_examples}
+
+### Retrieved Playbook Chunks
+{retrieved_chunks}
+
+### New Log to Triage
+{new_log}
+
+### Your Response (strictly follow the 5-field format)
+Severity: <Critical | High | Medium | Low | Needs Review>
+Analysis: <Brief explanation grounded in the retrieved playbook>
+Recommended Response: <Immediate response steps>
+Do: <Actionable steps to take>
+Don't: <Actions to avoid>

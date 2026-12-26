@@ -1,0 +1,22 @@
+{
+  "llm": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "temperature": 0.4
+  },
+  "rag": {
+    "embedding_backend": "sentence-transformers",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "top_k": 3,
+    "similarity_threshold": 0.3524
+  },
+  "paths": {
+    "pdf_path": "data/raw/AI SOC Analyst Fake Alerts.pdf",
+    "chunks_path": "data/chunks/chunks.json",
+    "vectorstore_dir": "vectorstore",
+    "new_logs_path": "new_logs.txt",
+    "system_prompt_path": "prompts/system_prompt.txt",
+    "few_shot_examples_path": "prompts/few_shot_examples.json",
+    "chat_template_path": "prompts/chat_template.txt"
+  }
+}
